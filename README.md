@@ -63,7 +63,7 @@ struct Engineer {
 
 **Tools & Platforms**
 <br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,arduino,raspberrypi&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,arduino,raspberrypi&theme=dark" />
 
 **Embedded & Hardware**
 <br/>
@@ -129,6 +129,24 @@ Controls a lamp and fan via button, IR remote, MQTT mobile app and Node-RED Dash
 Reads hand gestures from flex sensors via ADC to drive a servo door and a pump; shows soil moisture on an I2C display. Schematic drawn in Altium Designer.
 
 `MSP430` `C` `Altium`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Cafe Menu App](https://github.com/Ayer8315/cafe-menu-app)
+Desktop café management app: menu and recipe management, ingredient stock tracking with critical-level warnings, prepare/order/sell flows and a full transaction history stored in MySQL. Uses transactions and PreparedStatement for safe, consistent data.
+
+`Java` `Swing` `MySQL` `JDBC`
+
+</td>
+<td width="50%" valign="top">
+
+### [Mini Game Hub](https://github.com/Ayer8315/mini-game-center)
+Neon-themed game hub with an animated launcher and ten game cards; Snake and Memory Cards are fully playable in 1-player (vs. computer) and 2-player modes. All graphics drawn with Java2D and all sounds synthesized in code.
+
+`Java` `Swing` `Java2D`
 
 </td>
 </tr>
