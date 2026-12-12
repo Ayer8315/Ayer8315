@@ -99,7 +99,7 @@ struct Engineer {
 <tr>
 <td width="50%" valign="top">
 
-### [Image Processing-Based Strip Width Measurement and Quality Control System](https://github.com/Ayer8315/strip-width-measurement)
+### [Image Processing-Based Strip Width Measurement and Quality Control System](https://github.com/Ayer8315/Image-Processing-Based-Strip-Width-Measurement-and-Quality-Control-System)
 Vision-based quality control: measures a strip moving at 0.2 m/s under LED backlight with sub-pixel edge detection and gives a GOOD/NOT GOOD decision against a 6.40–6.60 mm tolerance.
 
 `Raspberry Pi 4` `Python` `OpenCV`
